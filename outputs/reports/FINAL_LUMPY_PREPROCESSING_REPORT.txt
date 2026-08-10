@@ -1,0 +1,46 @@
+======================================================================
+LUMPY SKIN DISEASE IMAGE PREPROCESSING REPORT
+======================================================================
+
+DATASET SUMMARY
+----------------------------------------------------------------------
+Classes: Lumpycows-1, Lumpycows-2
+Training images: 815
+Validation images: 199
+Testing images: 202
+Total images: 1216
+
+PREPROCESSING CONFIGURATION
+----------------------------------------------------------------------
+Color Space: RGB
+Image Resizing: 224 × 224 pixels
+Aspect Ratio Handling: Padding / aspect-ratio preservation
+Pixel Normalization: Pixel values scaled to [0, 1]
+Contrast Enhancement: CLAHE
+Sharpening: Applied
+Data Augmentation: Applied to training images only
+Validation/Test Augmentation: Not applied
+
+IMAGE DIMENSION VALIDATION
+----------------------------------------------------------------------
+Images checked: 1216
+Invalid dimensions: 0
+Status: PASSED
+
+NORMALIZATION
+----------------------------------------------------------------------
+Minimum: 0.000000
+Maximum: 1.000000
+Mean: 0.442240
+Standard Deviation: 0.323631
+
+IMAGE QUALITY COMPARISON
+----------------------------------------------------------------------
+Brightness: Original = 128.714, Processed = 92.351, Change = -28.25%
+Contrast: Original = 57.841, Processed = 88.806, Change = 53.54%
+Sharpness: Original = 3006.816, Processed = 29998.159, Change = 897.67%
+Entropy: Original = 7.310, Processed = 5.812, Change = -20.49%
+
+======================================================================
+END OF REPORT
+======================================================================

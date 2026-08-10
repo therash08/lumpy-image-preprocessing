@@ -1,0 +1,9 @@
+class,filename,original_path,processed_path
+Lumpycows-1,img1189.png,d:\lumpy_image_preprocessing\cleaned_dataset\Lumpycows-1\img1189.png,d:\lumpy_image_preprocessing\preprocessed_dataset\train\Lumpycows-1\img1189.png
+Lumpycows-1,img1044.png,d:\lumpy_image_preprocessing\cleaned_dataset\Lumpycows-1\img1044.png,d:\lumpy_image_preprocessing\preprocessed_dataset\train\Lumpycows-1\img1044.png
+Lumpycows-1,img1269.png,d:\lumpy_image_preprocessing\cleaned_dataset\Lumpycows-1\img1269.png,d:\lumpy_image_preprocessing\preprocessed_dataset\train\Lumpycows-1\img1269.png
+Lumpycows-1,img1318.png,d:\lumpy_image_preprocessing\cleaned_dataset\Lumpycows-1\img1318.png,d:\lumpy_image_preprocessing\preprocessed_dataset\train\Lumpycows-1\img1318.png
+Lumpycows-2,Lumpy_Skin_278-resized.png,d:\lumpy_image_preprocessing\cleaned_dataset\Lumpycows-2\Lumpy_Skin_278-resized.png,d:\lumpy_image_preprocessing\preprocessed_dataset\train\Lumpycows-2\Lumpy_Skin_278-resized.png
+Lumpycows-2,Lumpy_Skin_103-resized.png,d:\lumpy_image_preprocessing\cleaned_dataset\Lumpycows-2\Lumpy_Skin_103-resized.png,d:\lumpy_image_preprocessing\preprocessed_dataset\train\Lumpycows-2\Lumpy_Skin_103-resized.png
+Lumpycows-2,Lumpy_Skin_323-resized.png,d:\lumpy_image_preprocessing\cleaned_dataset\Lumpycows-2\Lumpy_Skin_323-resized.png,d:\lumpy_image_preprocessing\preprocessed_dataset\train\Lumpycows-2\Lumpy_Skin_323-resized.png
+Lumpycows-2,Lumpy_Skin_38-resized.png,d:\lumpy_image_preprocessing\cleaned_dataset\Lumpycows-2\Lumpy_Skin_38-resized.png,d:\lumpy_image_preprocessing\preprocessed_dataset\train\Lumpycows-2\Lumpy_Skin_38-resized.png

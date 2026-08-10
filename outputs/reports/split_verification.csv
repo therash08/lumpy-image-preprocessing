@@ -1,0 +1,7 @@
+Split,Class,Images
+TRAIN,Lumpycows-1,294
+TRAIN,Lumpycows-2,673
+VALIDATION,Lumpycows-1,63
+VALIDATION,Lumpycows-2,144
+TEST,Lumpycows-1,63
+TEST,Lumpycows-2,145
