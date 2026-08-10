@@ -1,0 +1,26 @@
+# Dataset folders
+Lumpycows-1/
+Lumpycows-2/
+cleaned_dataset/
+preprocessed_dataset/
+augmented_dataset/
+split_dataset/
+
+# Generated outputs
+outputs/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.dbs
